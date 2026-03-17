@@ -1,6 +1,9 @@
 QS Metadata Explorer is a free Chrome extension built for Qlik Sense developers working on both Cloud and On-Premise environments. It connects directly to your existing Qlik Sense session using the official Enigma.js library so no third-party servers, no APIs, no data ever leaves your browser.
 
+Install the Extension from [Google Web Store](https://chromewebstore.google.com/detail/qs-metadata-explorer/lhneindnpdaenoafbfghjckmfhafgbmi)
+
 ![image](https://github.com/idriss-benbassou/qs-metadata-explorer/blob/main/QS_meta_explorer1.JPG)
+
 
 **What it does:**
 - A demo video of how it works : [Video](https://www.linkedin.com/posts/idriss-benbassou_qlik-qliksense-qlikcloud-activity-7381236878127153152-ExAk?utm_source=share&utm_medium=member_desktop&rcm=ACoAABe69bgBd___A2KKQ8mjtQunxj4r2HmFYF0)
